@@ -1,0 +1,21 @@
+meta {
+  name: Create User
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:3000/api/users
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "Thomas Muller",
+    "email": "thomasmuller@example.com",
+    "password": "secret123",
+    "age": 25
+  }
+  
+}

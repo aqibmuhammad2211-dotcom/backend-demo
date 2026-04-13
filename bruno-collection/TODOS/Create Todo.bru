@@ -1,0 +1,21 @@
+meta {
+  name: Create Todo
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:4000/api/todos
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZGI2YzcxYjcwMjZlNzJmN2YwNjJiMyIsImlhdCI6MTc3NjEwNjAzNiwiZXhwIjoxNzc2NzEwODM2fQ.xWJYoPA3NzbQw43ahBMcTUqyWaFk6sPJgFD5JCbEfW0
+}
+
+body:json {
+  {
+    "title": "Buy groceries"
+  }
+}

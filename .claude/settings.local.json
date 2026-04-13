@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\HI\\Desktop\\my-project",
+      "C:\\Users\\HI\\Desktop\\blog-app"
+    ]
+  }
+}
